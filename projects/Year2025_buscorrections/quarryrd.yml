@@ -15,7 +15,7 @@ changes:
     links:
     - A: 300400
       B: 300401
-      model_link_id: 1750000
+      model_link_id: 1750533
       distance: 0.1097
       roadway: tertiary
       name: Quarry Rd
@@ -39,7 +39,7 @@ changes:
       lanes: 1
     - A: 300401
       B: 300400
-      model_link_id: 1750000
+      model_link_id: 1750534
       distance: 0.1097
       roadway: tertiary
       name: Quarry Rd
@@ -63,7 +63,7 @@ changes:
       lanes: 1
     - A: 219260
       B: 300400
-      model_link_id: 1750000
+      model_link_id: 1750535
       distance: 0.1707
       roadway: tertiary
       name: Quarry Rd
@@ -87,7 +87,7 @@ changes:
       lanes: 1
     - A: 300400
       B: 219260
-      model_link_id: 1750000
+      model_link_id: 1750536
       distance: 0.1707
       roadway: tertiary
       name: Quarry Rd

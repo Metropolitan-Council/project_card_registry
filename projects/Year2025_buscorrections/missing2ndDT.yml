@@ -7,7 +7,7 @@ changes:
     links:
     - A: 20758
       B: 343025
-      model_link_id: 1750000
+      model_link_id: 1750507
       distance: 0.00717854
       roadway: tertiary
       name: 2nd buslane
@@ -31,7 +31,7 @@ changes:
       lanes: 2
     - A: 343025
       B: 337255
-      model_link_id: 1750000
+      model_link_id: 1750508
       distance: 0.0608
       roadway: tertiary
       name: 2nd buslane
@@ -55,7 +55,7 @@ changes:
       lanes: 2
     - A: 337255
       B: 197710
-      model_link_id: 1750000
+      model_link_id: 1750509
       distance: 0.00453975
       roadway: tertiary
       name: 2nd buslane

@@ -20,7 +20,7 @@ changes:
     links:
     - A: 3254
       B: 27102
-      model_link_id: 1750000
+      model_link_id: 1750546
       distance: 0.1235
       roadway: residential
       name: Richefield Pkwy
@@ -44,7 +44,7 @@ changes:
       lanes: 1
     - A: 27102
       B: 3254
-      model_link_id: 1750000
+      model_link_id: 1750547
       distance: 0.1235
       roadway: residential
       name: Richfield Pkwy
@@ -68,7 +68,7 @@ changes:
       lanes: 1
     - A: 225131
       B: 26048
-      model_link_id: 1750000
+      model_link_id: 1750548
       distance: 0.2247
       roadway: tertiary
       name: 77th Street
@@ -92,7 +92,7 @@ changes:
       lanes: 2
     - A: 26048
       B: 196835
-      model_link_id: 1750000
+      model_link_id: 1750549
       distance: 0.2247
       roadway: residential
       name: 18th Avenue South

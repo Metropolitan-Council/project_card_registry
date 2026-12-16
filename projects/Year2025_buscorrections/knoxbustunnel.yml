@@ -15,7 +15,7 @@ changes:
     links:
     - A: 850004
       B: 255912
-      model_link_id: 1750000
+      model_link_id: 1750515
       distance: 0.1818
       roadway: residential
       name: Knox Bus
@@ -39,7 +39,7 @@ changes:
       lanes: 1
     - A: 255912
       B: 850004
-      model_link_id: 1750000
+      model_link_id: 1750516
       distance: 0.1818
       roadway: residential
       name: Knox Bus
@@ -63,7 +63,7 @@ changes:
       lanes: 1
     - A: 412909
       B: 850004
-      model_link_id: 1750000
+      model_link_id: 1750517
       distance: 0.08386
       roadway: residential
       name: Knox Avenue South
@@ -87,7 +87,7 @@ changes:
       lanes: 1
     - A: 850004
       B: 412909
-      model_link_id: 1750000
+      model_link_id: 1750518
       distance: 0.08386
       roadway: residential
       name: Knox Avenue South

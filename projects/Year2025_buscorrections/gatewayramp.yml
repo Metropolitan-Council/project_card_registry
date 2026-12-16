@@ -14,7 +14,7 @@ changes:
     links:
     - A: 197708
       B: 850003
-      model_link_id: 1750000
+      model_link_id: 1750543
       distance: 0.03952
       roadway: tertiary
       name: 4th Avenue South
@@ -38,7 +38,7 @@ changes:
       lanes: 3
     - A: 850003
       B: 337167
-      model_link_id: 1750000
+      model_link_id: 1750544
       distance: 0.02628
       roadway: tertiary
       name: 4th Avenue South
@@ -62,7 +62,7 @@ changes:
       lanes: 3
     - A: 850003
       B: 254057
-      model_link_id: 1750000
+      model_link_id: 1750545
       distance: 0.0777
       roadway: tertiary
       name: Gateway Ramp
