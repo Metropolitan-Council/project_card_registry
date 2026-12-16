@@ -1,0 +1,45 @@
+project: vh_buslinks
+tags: []
+dependencies: {}
+notes: ''
+changes:
+- roadway_property_change:
+    property_changes:
+      assign_group:
+        set: 98
+      roadway_class:
+        existing: 101
+        set: 40
+    facility:
+      links:
+        model_link_id:
+        - 49017
+        - 651509
+        - 48644
+        - 132606
+        - 28829
+        - 777922
+        - 116999
+        - 976441
+        - 154817
+        - 1050226
+        - 535212
+        - 239897
+        - 590790
+        - 815120
+        - 121743
+        - 15787
+        - 690690
+        - 85744
+        - 583990
+        - 1035479
+        - 149563
+        - 441593
+        - 677567
+        - 723002
+        - 385412
+        - 319336
+        - 560131
+        modes:
+        - any
+        ignore_missing: true

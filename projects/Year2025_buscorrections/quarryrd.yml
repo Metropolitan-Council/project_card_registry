@@ -1,0 +1,131 @@
+project: quarryrd
+tags: []
+dependencies: {}
+notes: ''
+changes:
+- roadway_deletion:
+    links:
+      model_link_id:
+      - 823109
+      - 433182
+      modes:
+      - any
+      ignore_missing: true
+- roadway_addition:
+    links:
+    - A: 300400
+      B: 300401
+      model_link_id: 1750000
+      distance: 0.1097
+      roadway: tertiary
+      name: Quarry Rd
+      roadway_class: 40
+      assign_group: 7
+      area_type: 2
+      county: 3
+      centroidconnect: 0
+      drive_access: false
+      walk_access: true
+      bike_access: true
+      bus_only: false
+      rail_only: false
+      bike: 3
+      walk: 3
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 1
+    - A: 300401
+      B: 300400
+      model_link_id: 1750000
+      distance: 0.1097
+      roadway: tertiary
+      name: Quarry Rd
+      roadway_class: 40
+      assign_group: 7
+      area_type: 2
+      county: 3
+      centroidconnect: 0
+      drive_access: false
+      walk_access: true
+      bike_access: true
+      bus_only: false
+      rail_only: false
+      bike: 3
+      walk: 3
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 1
+    - A: 219260
+      B: 300400
+      model_link_id: 1750000
+      distance: 0.1707
+      roadway: tertiary
+      name: Quarry Rd
+      roadway_class: 40
+      assign_group: 7
+      area_type: 2
+      county: 3
+      centroidconnect: 0
+      drive_access: false
+      walk_access: true
+      bike_access: true
+      bus_only: false
+      rail_only: false
+      bike: 3
+      walk: 3
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 1
+    - A: 300400
+      B: 219260
+      model_link_id: 1750000
+      distance: 0.1707
+      roadway: tertiary
+      name: Quarry Rd
+      roadway_class: 40
+      assign_group: 7
+      area_type: 2
+      county: 3
+      centroidconnect: 0
+      drive_access: false
+      walk_access: true
+      bike_access: true
+      bus_only: false
+      rail_only: false
+      bike: 3
+      walk: 3
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 1
+- roadway_property_change:
+    property_changes:
+      roadway:
+        existing: service
+        set: tertiary
+      roadway_class:
+        existing: 101
+        set: 40
+      assign_group:
+        set: 7
+    facility:
+      links:
+        model_link_id:
+        - 889482
+        - 528112
+        - 433804
+        - 906235
+        modes:
+        - any
+        ignore_missing: true

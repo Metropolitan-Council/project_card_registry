@@ -1,0 +1,96 @@
+project: gatewayramp
+tags: []
+dependencies: {}
+notes: ''
+changes:
+- roadway_deletion:
+    links:
+      model_link_id:
+      - 486446
+      modes:
+      - any
+      ignore_missing: true
+- roadway_addition:
+    links:
+    - A: 197708
+      B: 950220
+      model_link_id: 1750000
+      distance: 0.03952
+      roadway: tertiary
+      name: 4th Avenue South
+      roadway_class: 40
+      assign_group: 7
+      area_type: 5
+      county: 4
+      centroidconnect: 0
+      drive_access: true
+      walk_access: true
+      bike_access: true
+      bus_only: false
+      rail_only: false
+      bike: 3
+      walk: 3
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 3
+    - A: 950220
+      B: 337167
+      model_link_id: 1750000
+      distance: 0.02628
+      roadway: tertiary
+      name: 4th Avenue South
+      roadway_class: 40
+      assign_group: 7
+      area_type: 5
+      county: 4
+      centroidconnect: 0
+      drive_access: true
+      walk_access: true
+      bike_access: true
+      bus_only: false
+      rail_only: false
+      bike: 3
+      walk: 3
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 3
+    - A: 950220
+      B: 254057
+      model_link_id: 1750000
+      distance: 0.0777
+      roadway: tertiary
+      name: Gateway Ramp
+      roadway_class: 40
+      assign_group: 98
+      area_type: 5
+      county: 4
+      centroidconnect: 0
+      drive_access: true
+      walk_access: true
+      bike_access: true
+      bus_only: false
+      rail_only: false
+      bike: 3
+      walk: 3
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 1
+    nodes:
+    - county: '0'
+      drive_access: 0.0
+      walk_access: 0.0
+      bike_access: 0.0
+      rail_only: 0
+      model_node_id: 950220
+      osm_node_id: ''
+      X: -93.26317312919898
+      Y: 44.97885978507034

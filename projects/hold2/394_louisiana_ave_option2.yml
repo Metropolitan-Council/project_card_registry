@@ -1,0 +1,23 @@
+project: 394_louisiana_ave_laneadd
+dependencies:
+  prerequisites:
+  - 394 eb managed lane
+tags: []
+notes: ''
+changes:
+- roadway_property_change:
+    property_changes:
+      lanes:
+        set: 4
+        scoped:
+        - set: 3
+          timespan:
+          - 06:00
+          - '10:00'
+    facility:
+      links:
+        model_link_id:
+        - 35474
+        - 327432
+        modes:
+        - any

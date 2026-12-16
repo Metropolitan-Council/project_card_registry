@@ -1,0 +1,234 @@
+project: lexingtonreconnect
+tags: []
+dependencies: {}
+notes: ''
+changes:
+- roadway_deletion:
+    links:
+      model_link_id:
+      - 139913
+      - 778140
+      - 154110
+      - 309813
+      - 892934
+      - 701175
+      - 311574
+      - 355093
+      - 661219
+      - 708241
+      - 112285
+      - 79240
+      - 960896
+      - 160299
+      - 693346
+      - 889128
+      - 389474
+      - 74638
+      - 760974
+      - 361039
+      - 118160
+      - 647621
+      - 344572
+      - 871197
+      - 584726
+      - 281188
+      - 288822
+      - 650135
+      - 454860
+      - 262041
+      - 615842
+      - 155907
+      modes:
+      - any
+      ignore_missing: true
+- roadway_addition:
+    links:
+    - A: 125968
+      B: 315885
+      model_link_id: 1750000
+      distance: 0.0593
+      roadway: residential
+      name: Lexington
+      roadway_class: 30
+      assign_group: 6
+      area_type: 4
+      county: 5
+      centroidconnect: 0
+      drive_access: true
+      walk_access: true
+      bike_access: true
+      bus_only: false
+      rail_only: false
+      bike: 3
+      walk: 3
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 1
+    - A: 315885
+      B: 125968
+      model_link_id: 1750000
+      distance: 0.0593
+      roadway: residential
+      name: Lexington
+      roadway_class: 30
+      assign_group: 6
+      area_type: 4
+      county: 5
+      centroidconnect: 0
+      drive_access: true
+      walk_access: true
+      bike_access: true
+      bus_only: false
+      rail_only: false
+      bike: 3
+      walk: 3
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 1
+    - A: 125970
+      B: 126857
+      model_link_id: 1750000
+      distance: 0.13382
+      roadway: residential
+      name: Lexington
+      roadway_class: 30
+      assign_group: 6
+      area_type: 4
+      county: 5
+      centroidconnect: 0
+      drive_access: true
+      walk_access: true
+      bike_access: true
+      bus_only: false
+      rail_only: false
+      bike: 3
+      walk: 3
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 1
+    - A: 126857
+      B: 125970
+      model_link_id: 1750000
+      distance: 0.13382
+      roadway: residential
+      name: Lexington
+      roadway_class: 30
+      assign_group: 6
+      area_type: 4
+      county: 5
+      centroidconnect: 0
+      drive_access: true
+      walk_access: true
+      bike_access: true
+      bus_only: false
+      rail_only: false
+      bike: 3
+      walk: 3
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 1
+- roadway_property_change:
+    property_changes:
+      name:
+        existing: Elway Street
+        set: Lexington
+      roadway_class:
+        existing: 40
+        set: 30
+      assign_group:
+        set: 6
+    facility:
+      links:
+        model_link_id:
+        - 348533
+        - 357758
+        - 226523
+        - 196366
+        - 23998
+        - 167661
+        - 200768
+        - 24718
+        modes:
+        - any
+        ignore_missing: true
+- roadway_property_change:
+    property_changes:
+      name:
+        existing: Elway Street
+        set: Lexington
+      roadway_class:
+        existing: 50
+        set: 30
+      assign_group:
+        set: 6
+    facility:
+      links:
+        model_link_id:
+        - 701112
+        - 197689
+        - 92638
+        - 901793
+        modes:
+        - any
+        ignore_missing: true
+- roadway_property_change:
+    property_changes:
+      name:
+        existing: Lexington Parkway South
+        set: Old Lexington
+      assign_group:
+        set: 103
+    facility:
+      links:
+        model_link_id:
+        - 287985
+        - 821053
+        modes:
+        - any
+        ignore_missing: true
+- roadway_property_change:
+    property_changes:
+      bike:
+        existing: 0
+        set: 3
+      bike_access:
+        existing: false
+        set: true
+    facility:
+      links:
+        model_link_id:
+        - 622511
+        - 364639
+        - 697674
+        - 391343
+        modes:
+        - any
+        ignore_missing: true
+- roadway_property_change:
+    property_changes:
+      roadway_class:
+        existing: 40
+        set: 30
+      assign_group:
+        set: 6
+    facility:
+      links:
+        model_link_id:
+        - 408035
+        - 884215
+        - 258745
+        modes:
+        - any
+        ignore_missing: true

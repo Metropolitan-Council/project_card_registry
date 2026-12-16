@@ -1,0 +1,103 @@
+project: anoka
+tags: []
+dependencies: {}
+notes: ''
+changes:
+- roadway_addition:
+    links:
+    - A: 37656
+      B: 49057
+      model_link_id: 1750000
+      distance: 0.31222
+      roadway: service
+      name: ''
+      roadway_class: 101
+      assign_group: 98
+      area_type: 2
+      county: 1
+      centroidconnect: 0
+      drive_access: true
+      walk_access: true
+      bike_access: true
+      bus_only: true
+      rail_only: false
+      bike: 3
+      walk: 3
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 1
+    - A: 49057
+      B: 37656
+      model_link_id: 1750000
+      distance: 0.31222
+      roadway: service
+      name: ''
+      roadway_class: 101
+      assign_group: 98
+      area_type: 2
+      county: 1
+      centroidconnect: 0
+      drive_access: true
+      walk_access: true
+      bike_access: true
+      bus_only: true
+      rail_only: false
+      bike: 3
+      walk: 3
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 1
+    - A: 42428
+      B: 36919
+      model_link_id: 1750000
+      distance: 0.1967
+      roadway: tertiary
+      name: Garfield Street West
+      roadway_class: 40
+      assign_group: 7
+      area_type: 2
+      county: 1
+      centroidconnect: 0
+      drive_access: true
+      walk_access: true
+      bike_access: true
+      bus_only: false
+      rail_only: false
+      bike: 3
+      walk: 3
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 1
+    - A: 36919
+      B: 42428
+      model_link_id: 1750000
+      distance: 0.1967
+      roadway: tertiary
+      name: Garfield Street West
+      roadway_class: 40
+      assign_group: 7
+      area_type: 2
+      county: 1
+      centroidconnect: 0
+      drive_access: true
+      walk_access: true
+      bike_access: true
+      bus_only: false
+      rail_only: false
+      bike: 3
+      walk: 3
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 1

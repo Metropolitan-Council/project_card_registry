@@ -1,0 +1,90 @@
+project: edina
+tags: []
+dependencies: {}
+notes: ''
+changes:
+- roadway_property_change:
+    property_changes:
+      roadway_class:
+        existing: 101
+        set: 40
+      assign_group:
+        set: 98
+    facility:
+      links:
+        model_link_id:
+        - 358632
+        - 393253
+        - 899857
+        - 603397
+        - 462231
+        - 293958
+        - 230704
+        - 598336
+        - 895362
+        - 975372
+        - 399630
+        - 460425
+        - 193787
+        - 936295
+        - 1047686
+        - 904542
+        - 125703
+        - 135393
+        - 747881
+        - 989538
+        - 477431
+        - 359205
+        - 747691
+        - 920340
+        - 93031
+        - 465851
+        - 1022197
+        - 685250
+        - 402829
+        - 186188
+        - 867885
+        - 786350
+        - 221702
+        - 875519
+        - 144251
+        - 793802
+        - 394502
+        - 75893
+        - 821189
+        - 560788
+        - 386989
+        - 520151
+        - 556487
+        - 965692
+        - 330614
+        - 962163
+        modes:
+        - any
+        ignore_missing: true
+- roadway_property_change:
+    property_changes:
+      roadway_class:
+        existing: 101
+        set: 40
+    facility:
+      links:
+        model_link_id:
+        - 335983
+        - 567537
+        - 49611
+        - 50307
+        - 457902
+        - 3835
+        - 711205
+        - 406531
+        - 360414
+        - 685108
+        - 163467
+        - 519719
+        - 709983
+        - 346715
+        - 56072
+        modes:
+        - any
+        ignore_missing: true

@@ -1,0 +1,138 @@
+project: yellowcircledrive
+tags: []
+dependencies: {}
+notes: ''
+changes:
+- roadway_deletion:
+    links:
+      model_link_id:
+      - 441236
+      - 53972
+      - 310924
+      - 303764
+      - 270970
+      modes:
+      - any
+      ignore_missing: true
+- roadway_addition:
+    links:
+    - A: 259337
+      B: 259333
+      model_link_id: 1750000
+      distance: 0.04884
+      roadway: residential
+      name: ''
+      roadway_class: 50
+      assign_group: 50
+      area_type: 2
+      county: 4
+      centroidconnect: 0
+      drive_access: true
+      walk_access: true
+      bike_access: true
+      bus_only: false
+      rail_only: false
+      bike: 3
+      walk: 3
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 2
+    - A: 259333
+      B: 320887
+      model_link_id: 1750000
+      distance: 0.06048
+      roadway: residential
+      name: ''
+      roadway_class: 50
+      assign_group: 50
+      area_type: 2
+      county: 4
+      centroidconnect: 0
+      drive_access: true
+      walk_access: true
+      bike_access: true
+      bus_only: false
+      rail_only: false
+      bike: 3
+      walk: 3
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 2
+    - A: 320887
+      B: 320939
+      model_link_id: 1750000
+      distance: 0.04958
+      roadway: residential
+      name: ''
+      roadway_class: 50
+      assign_group: 50
+      area_type: 2
+      county: 4
+      centroidconnect: 0
+      drive_access: true
+      walk_access: true
+      bike_access: true
+      bus_only: false
+      rail_only: false
+      bike: 3
+      walk: 3
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 2
+    - A: 320939
+      B: 259343
+      model_link_id: 1750000
+      distance: 0.07372
+      roadway: residential
+      name: ''
+      roadway_class: 50
+      assign_group: 50
+      area_type: 2
+      county: 4
+      centroidconnect: 0
+      drive_access: true
+      walk_access: true
+      bike_access: true
+      bus_only: false
+      rail_only: false
+      bike: 3
+      walk: 3
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 2
+    - A: 259343
+      B: 259338
+      model_link_id: 1750000
+      distance: 0.03935
+      roadway: residential
+      name: ''
+      roadway_class: 50
+      assign_group: 50
+      area_type: 2
+      county: 4
+      centroidconnect: 0
+      drive_access: true
+      walk_access: true
+      bike_access: true
+      bus_only: false
+      rail_only: false
+      bike: 3
+      walk: 3
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 2

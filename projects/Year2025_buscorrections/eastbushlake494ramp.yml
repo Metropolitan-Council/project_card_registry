@@ -1,0 +1,162 @@
+project: eastbushlake494ramp
+tags: []
+dependencies: {}
+notes: ''
+changes:
+- roadway_deletion:
+    links:
+      model_link_id:
+      - 424003
+      modes:
+      - any
+      ignore_missing: true
+- roadway_addition:
+    links:
+    - A: 950224
+      B: 199430
+      model_link_id: 1750000
+      distance: 1.0947
+      roadway: motorway
+      name: ''
+      roadway_class: 60
+      assign_group: 1
+      area_type: 3
+      county: 4
+      centroidconnect: 0
+      drive_access: true
+      walk_access: false
+      bike_access: false
+      bus_only: false
+      rail_only: false
+      bike: 0
+      walk: 0
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 2.0
+      ttime_assert: 0.0
+      lanes: 4
+    - A: 6159
+      B: 950224
+      model_link_id: 1750000
+      distance: 0.3525
+      roadway: motorway
+      name: ''
+      roadway_class: 60
+      assign_group: 1
+      area_type: 3
+      county: 4
+      centroidconnect: 0
+      drive_access: true
+      walk_access: false
+      bike_access: false
+      bus_only: false
+      rail_only: false
+      bike: 0
+      walk: 0
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 2.0
+      ttime_assert: 0.0
+      lanes: 4
+    - A: 950225
+      B: 950226
+      model_link_id: 1750000
+      distance: 0.14257
+      roadway: motorway
+      name: ''
+      roadway_class: 10
+      assign_group: 4
+      area_type: 3
+      county: 4
+      centroidconnect: 0
+      drive_access: true
+      walk_access: false
+      bike_access: false
+      bus_only: false
+      rail_only: false
+      bike: 0
+      walk: 0
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 1
+    - A: 950226
+      B: 950224
+      model_link_id: 1750000
+      distance: 0.07643
+      roadway: motorway
+      name: ''
+      roadway_class: 10
+      assign_group: 4
+      area_type: 3
+      county: 4
+      centroidconnect: 0
+      drive_access: true
+      walk_access: false
+      bike_access: false
+      bus_only: false
+      rail_only: false
+      bike: 0
+      walk: 0
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 1
+    - A: 268933
+      B: 950225
+      model_link_id: 1750000
+      distance: 0.1047
+      roadway: motorway
+      name: ''
+      roadway_class: 10
+      assign_group: 4
+      area_type: 3
+      county: 4
+      centroidconnect: 0
+      drive_access: true
+      walk_access: false
+      bike_access: false
+      bus_only: false
+      rail_only: false
+      bike: 0
+      walk: 0
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 1
+    nodes:
+    - county: '0'
+      drive_access: 0.0
+      walk_access: 0.0
+      bike_access: 0.0
+      rail_only: 0
+      model_node_id: 950224
+      osm_node_id: ''
+      X: -93.36436001897174
+      Y: 44.85992545458106
+    - county: '0'
+      drive_access: 0.0
+      walk_access: 0.0
+      bike_access: 0.0
+      rail_only: 0
+      model_node_id: 950225
+      osm_node_id: ''
+      X: -93.36048046639586
+      Y: 44.85889413834518
+    - county: '0'
+      drive_access: 0.0
+      walk_access: 0.0
+      bike_access: 0.0
+      rail_only: 0
+      model_node_id: 950226
+      osm_node_id: ''
+      X: -93.36282559569902
+      Y: 44.86011236773044

@@ -3,8 +3,6 @@ tags:
 - year 2025
 - B Line Bus 
 dependencies:
-  prerequisites:
-  - lakestreet_bline_lanes
 notes: ''
 changes:
 - roadway_property_change:

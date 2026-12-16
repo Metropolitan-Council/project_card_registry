@@ -1,0 +1,30 @@
+project: manual_busedits
+tags: []
+dependencies: {}
+notes: ''
+changes:
+- roadway_deletion:
+    links:
+      model_link_id:
+      - 658384
+      - 271308
+      - 557907
+      - 302820
+      - 21844
+      modes:
+      - any
+- roadway_property_change:
+    property_changes:
+      assign_group:
+        set: 98
+      roadway_class:
+        set: 40
+    facility:
+      links:
+        model_link_id:
+        - 748823
+        - 467557
+        - 315842
+        - 166704
+        modes:
+        - any

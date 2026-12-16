@@ -1,0 +1,65 @@
+project: stillwaterblvd
+tags: []
+dependencies: {}
+notes: ''
+changes:
+- roadway_deletion:
+    links:
+      model_link_id:
+      - 121653
+      - 167139
+      modes:
+      - any
+      ignore_missing: true
+- roadway_property_change:
+    property_changes:
+      roadway_class:
+        existing: 40
+        set: 50
+      assign_group:
+        set: 50
+    facility:
+      links:
+        model_link_id:
+        - 13038
+        - 630864
+        - 532079
+        - 960487
+        - 508542
+        - 823786
+        - 144930
+        - 623748
+        - 856881
+        - 95558
+        - 411654
+        - 668166
+        modes:
+        - any
+        ignore_missing: true
+- roadway_property_change:
+    property_changes:
+      roadway_class:
+        existing: 50
+        set: 40
+      assign_group:
+        set: 6
+    facility:
+      links:
+        model_link_id:
+        - 452801
+        - 571553
+        modes:
+        - any
+        ignore_missing: true
+- roadway_property_change:
+    property_changes:
+      assign_group:
+        set: 6
+    facility:
+      links:
+        model_link_id:
+        - 12981
+        - 958924
+        modes:
+        - any
+        ignore_missing: true

@@ -1,0 +1,79 @@
+project: missing2ndDT
+tags: []
+dependencies: {}
+notes: ''
+changes:
+- roadway_addition:
+    links:
+    - A: 20758
+      B: 343025
+      model_link_id: 1750000
+      distance: 0.00717854
+      roadway: tertiary
+      name: 2nd buslane
+      roadway_class: 40
+      assign_group: 98
+      area_type: 5
+      county: 4
+      centroidconnect: 0
+      drive_access: true
+      walk_access: true
+      bike_access: true
+      bus_only: true
+      rail_only: false
+      bike: 1
+      walk: 1
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 2
+    - A: 343025
+      B: 337255
+      model_link_id: 1750000
+      distance: 0.0608
+      roadway: tertiary
+      name: 2nd buslane
+      roadway_class: 40
+      assign_group: 98
+      area_type: 5
+      county: 4
+      centroidconnect: 0
+      drive_access: true
+      walk_access: true
+      bike_access: true
+      bus_only: true
+      rail_only: false
+      bike: 1
+      walk: 1
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 2
+    - A: 337255
+      B: 197710
+      model_link_id: 1750000
+      distance: 0.00453975
+      roadway: tertiary
+      name: 2nd buslane
+      roadway_class: 40
+      assign_group: 98
+      area_type: 5
+      county: 4
+      centroidconnect: 0
+      drive_access: true
+      walk_access: true
+      bike_access: true
+      bus_only: true
+      rail_only: false
+      bike: 1
+      walk: 1
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 2

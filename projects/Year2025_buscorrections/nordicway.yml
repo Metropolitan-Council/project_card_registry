@@ -1,0 +1,276 @@
+project: nordicway
+tags: []
+dependencies: {}
+notes: ''
+changes:
+- roadway_deletion:
+    links:
+      model_link_id:
+      - 942010
+      - 491814
+      - 324353
+      - 746337
+      modes:
+      - any
+      ignore_missing: true
+- roadway_addition:
+    links:
+    - A: 90009
+      B: 950218
+      model_link_id: 1750000
+      distance: 0.11769
+      roadway: tertiary
+      name: Ames Crossing Road
+      roadway_class: 40
+      assign_group: 7
+      area_type: 2
+      county: 3
+      centroidconnect: 0
+      drive_access: true
+      walk_access: true
+      bike_access: true
+      bus_only: false
+      rail_only: false
+      bike: 3
+      walk: 3
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 1
+    - A: 950218
+      B: 410764
+      model_link_id: 1750000
+      distance: 0.08782
+      roadway: tertiary
+      name: Ames Crossing Road
+      roadway_class: 40
+      assign_group: 7
+      area_type: 2
+      county: 3
+      centroidconnect: 0
+      drive_access: true
+      walk_access: true
+      bike_access: true
+      bus_only: false
+      rail_only: false
+      bike: 3
+      walk: 3
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 1
+    - A: 410764
+      B: 950218
+      model_link_id: 1750000
+      distance: 0.08782
+      roadway: tertiary
+      name: Ames Crossing Road
+      roadway_class: 40
+      assign_group: 7
+      area_type: 2
+      county: 3
+      centroidconnect: 0
+      drive_access: true
+      walk_access: true
+      bike_access: true
+      bus_only: false
+      rail_only: false
+      bike: 3
+      walk: 3
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 1
+    - A: 950218
+      B: 90009
+      model_link_id: 1750000
+      distance: 0.11769
+      roadway: tertiary
+      name: Ames Crossing Road
+      roadway_class: 40
+      assign_group: 7
+      area_type: 2
+      county: 3
+      centroidconnect: 0
+      drive_access: true
+      walk_access: true
+      bike_access: true
+      bus_only: false
+      rail_only: false
+      bike: 3
+      walk: 3
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 1
+    - A: 89322
+      B: 950219
+      model_link_id: 1750000
+      distance: 0.18785
+      roadway: tertiary
+      name: O Neill Drive
+      roadway_class: 40
+      assign_group: 7
+      area_type: 2
+      county: 3
+      centroidconnect: 0
+      drive_access: true
+      walk_access: true
+      bike_access: true
+      bus_only: false
+      rail_only: false
+      bike: 3
+      walk: 3
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 1
+    - A: 950219
+      B: 89323
+      model_link_id: 1750000
+      distance: 0.72547
+      roadway: tertiary
+      name: O Neill Drive
+      roadway_class: 40
+      assign_group: 7
+      area_type: 2
+      county: 3
+      centroidconnect: 0
+      drive_access: true
+      walk_access: true
+      bike_access: true
+      bus_only: false
+      rail_only: false
+      bike: 3
+      walk: 3
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 1
+    - A: 89323
+      B: 950219
+      model_link_id: 1750000
+      distance: 0.72547
+      roadway: tertiary
+      name: O Neill Drive
+      roadway_class: 40
+      assign_group: 7
+      area_type: 2
+      county: 3
+      centroidconnect: 0
+      drive_access: true
+      walk_access: true
+      bike_access: true
+      bus_only: false
+      rail_only: false
+      bike: 3
+      walk: 3
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 1
+    - A: 950219
+      B: 89322
+      model_link_id: 1750000
+      distance: 0.18785
+      roadway: tertiary
+      name: O Neill Drive
+      roadway_class: 40
+      assign_group: 7
+      area_type: 2
+      county: 3
+      centroidconnect: 0
+      drive_access: true
+      walk_access: true
+      bike_access: true
+      bus_only: false
+      rail_only: false
+      bike: 3
+      walk: 3
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 1
+    - A: 950218
+      B: 950219
+      model_link_id: 1750000
+      distance: 0.1508
+      roadway: tertiary
+      name: Nordic
+      roadway_class: 40
+      assign_group: 7
+      area_type: 2
+      county: 3
+      centroidconnect: 0
+      drive_access: true
+      walk_access: true
+      bike_access: true
+      bus_only: false
+      rail_only: false
+      bike: 3
+      walk: 3
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 1
+    - A: 950219
+      B: 950218
+      model_link_id: 1750000
+      distance: 0.1508
+      roadway: tertiary
+      name: Nordic
+      roadway_class: 40
+      assign_group: 7
+      area_type: 2
+      county: 3
+      centroidconnect: 0
+      drive_access: true
+      walk_access: true
+      bike_access: true
+      bus_only: false
+      rail_only: false
+      bike: 3
+      walk: 3
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 1
+    nodes:
+    - county: '0'
+      drive_access: 0.0
+      walk_access: 0.0
+      bike_access: 0.0
+      rail_only: 0
+      model_node_id: 950218
+      osm_node_id: ''
+      X: -93.10983150259267
+      Y: 44.85930302096519
+    - county: '0'
+      drive_access: 0.0
+      walk_access: 0.0
+      bike_access: 0.0
+      rail_only: 0
+      model_node_id: 950219
+      osm_node_id: ''
+      X: -93.11177737848783
+      Y: 44.860992963685895

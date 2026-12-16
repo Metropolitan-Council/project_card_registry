@@ -1,0 +1,270 @@
+project: richfield77_v2
+tags: []
+dependencies: {}
+notes: ''
+changes:
+- roadway_deletion:
+    links:
+      model_link_id:
+      - 295641
+      - 825175
+      - 191544
+      - 897277
+      - 846661
+      - 891284
+      - 8485
+      modes:
+      - any
+      ignore_missing: true
+- roadway_addition:
+    links:
+    - A: 3254
+      B: 27102
+      model_link_id: 1750000
+      distance: 0.1235
+      roadway: residential
+      name: Richefield Pkwy
+      roadway_class: 40
+      assign_group: 7
+      area_type: 4
+      county: 4
+      centroidconnect: 0
+      drive_access: true
+      walk_access: true
+      bike_access: true
+      bus_only: false
+      rail_only: false
+      bike: 3
+      walk: 3
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 1
+    - A: 27102
+      B: 3254
+      model_link_id: 1750000
+      distance: 0.1235
+      roadway: residential
+      name: Richfield Pkwy
+      roadway_class: 40
+      assign_group: 7
+      area_type: 4
+      county: 4
+      centroidconnect: 0
+      drive_access: true
+      walk_access: true
+      bike_access: true
+      bus_only: false
+      rail_only: false
+      bike: 3
+      walk: 3
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 1
+    - A: 225131
+      B: 26048
+      model_link_id: 1750000
+      distance: 0.2247
+      roadway: tertiary
+      name: 77th Street
+      roadway_class: 30
+      assign_group: 5
+      area_type: 4
+      county: 4
+      centroidconnect: 0
+      drive_access: true
+      walk_access: true
+      bike_access: true
+      bus_only: false
+      rail_only: false
+      bike: 3
+      walk: 3
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 2
+    - A: 26048
+      B: 196835
+      model_link_id: 1750000
+      distance: 0.2247
+      roadway: residential
+      name: 18th Avenue South
+      roadway_class: 30
+      assign_group: 5
+      area_type: 4
+      county: 4
+      centroidconnect: 0
+      drive_access: true
+      walk_access: true
+      bike_access: true
+      bus_only: false
+      rail_only: false
+      bike: 3
+      walk: 3
+      MNPASS_CODE: 0
+      MNPASS_PAY: 0
+      managed: 0
+      trn_priority: 0.0
+      ttime_assert: 0.0
+      lanes: 2
+- roadway_property_change:
+    property_changes:
+      roadway:
+        existing: tertiary
+        set: secondary
+      roadway_class:
+        existing: 40
+        set: 30
+      assign_group:
+        set: 5
+    facility:
+      links:
+        model_link_id:
+        - 74511
+        - 176428
+        - 276722
+        - 47161
+        - 144856
+        - 292821
+        - 476999
+        - 376943
+        - 265158
+        - 443417
+        - 24321
+        - 167371
+        - 364498
+        - 220366
+        - 11422
+        - 278727
+        - 13881
+        - 213194
+        - 186001
+        - 467374
+        - 448396
+        - 436272
+        - 183809
+        - 171597
+        - 227067
+        - 279487
+        - 356819
+        - 273708
+        - 23196
+        - 123915
+        - 420109
+        modes:
+        - any
+        ignore_missing: true
+- roadway_property_change:
+    property_changes:
+      roadway_class:
+        existing: 40
+        set: 30
+      assign_group:
+        set: 5
+      lanes:
+        existing: 1
+        set: 2
+    facility:
+      links:
+        model_link_id:
+        - 244582
+        - 310388
+        - 2871
+        - 1037912
+        - 235046
+        - 389412
+        - 649885
+        - 334351
+        - 243515
+        - 550407
+        - 219862
+        modes:
+        - any
+        ignore_missing: true
+- roadway_property_change:
+    property_changes:
+      roadway_class:
+        existing: 40
+        set: 30
+      assign_group:
+        set: 5
+    facility:
+      links:
+        model_link_id:
+        - 251135
+        - 345833
+        - 214263
+        - 951148
+        - 39058
+        - 468814
+        - 572281
+        - 543156
+        - 627776
+        - 732921
+        - 323665
+        - 455976
+        - 752854
+        - 295131
+        - 281887
+        - 242318
+        - 359152
+        - 338945
+        - 526150
+        - 133799
+        - 324194
+        - 16442
+        - 269730
+        - 459798
+        - 276651
+        modes:
+        - any
+        ignore_missing: true
+- roadway_property_change:
+    property_changes:
+      roadway_class:
+        existing: 60
+        set: 30
+      assign_group:
+        set: 7
+    facility:
+      links:
+        model_link_id:
+        - 9444
+        - 149013
+        modes:
+        - any
+        ignore_missing: true
+- roadway_property_change:
+    property_changes:
+      assign_group:
+        set: 3
+    facility:
+      links:
+        model_link_id:
+        - 173300
+        modes:
+        - any
+        ignore_missing: true
+- roadway_property_change:
+    property_changes:
+      assign_group:
+        set: 7
+    facility:
+      links:
+        model_link_id:
+        - 547004
+        - 417428
+        - 98209
+        - 508281
+        - 183546
+        - 154469
+        modes:
+        - any
+        ignore_missing: true

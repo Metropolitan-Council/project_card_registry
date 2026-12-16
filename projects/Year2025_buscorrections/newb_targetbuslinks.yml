@@ -1,0 +1,96 @@
+project: newb_targetbuslinks
+tags: []
+dependencies: {}
+notes: ''
+changes:
+- roadway_property_change:
+    property_changes:
+      roadway_class:
+        existing: 101
+        set: 40
+      assign_group:
+        set: 101
+    facility:
+      links:
+        model_link_id:
+        - 506905
+        - 1023413
+        - 579974
+        - 828631
+        - 350883
+        - 230925
+        - 368731
+        - 562800
+        - 573463
+        - 391162
+        - 828181
+        - 838373
+        - 152391
+        - 494805
+        - 562690
+        - 462742
+        - 780926
+        - 280879
+        - 888196
+        - 302578
+        - 668501
+        - 184988
+        - 385195
+        - 678510
+        - 298634
+        - 608404
+        modes:
+        - any
+        ignore_missing: true
+- roadway_property_change:
+    property_changes:
+      roadway_class:
+        existing: 101
+        set: 40
+      assign_group:
+        set: 98
+    facility:
+      links:
+        model_link_id:
+        - 738395
+        - 165893
+        - 341134
+        - 72458
+        - 744535
+        - 813957
+        - 539106
+        - 1017967
+        - 163766
+        - 765322
+        - 41310
+        - 804532
+        - 264341
+        - 733732
+        - 236787
+        - 790511
+        - 118024
+        - 1045041
+        - 502260
+        - 925184
+        - 1045523
+        - 304881
+        modes:
+        - any
+        ignore_missing: true
+- roadway_property_change:
+    property_changes:
+      roadway_class:
+        existing: 101
+        set: 40
+    facility:
+      links:
+        model_link_id:
+        - 304170
+        - 681670
+        - 412109
+        - 935990
+        - 19524
+        - 934370
+        modes:
+        - any
+        ignore_missing: true
