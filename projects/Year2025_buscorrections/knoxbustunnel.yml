@@ -13,7 +13,7 @@ changes:
       ignore_missing: true
 - roadway_addition:
     links:
-    - A: 950223
+    - A: 850004
       B: 255912
       model_link_id: 1750000
       distance: 0.1818
@@ -38,7 +38,7 @@ changes:
       ttime_assert: 0.0
       lanes: 1
     - A: 255912
-      B: 950223
+      B: 850004
       model_link_id: 1750000
       distance: 0.1818
       roadway: residential
@@ -62,7 +62,7 @@ changes:
       ttime_assert: 0.0
       lanes: 1
     - A: 412909
-      B: 950223
+      B: 850004
       model_link_id: 1750000
       distance: 0.08386
       roadway: residential
@@ -85,7 +85,7 @@ changes:
       trn_priority: 0.0
       ttime_assert: 0.0
       lanes: 1
-    - A: 950223
+    - A: 850004
       B: 412909
       model_link_id: 1750000
       distance: 0.08386
@@ -115,7 +115,7 @@ changes:
       walk_access: 0.0
       bike_access: 0.0
       rail_only: 0
-      model_node_id: 950223
+      model_node_id: 850004
       osm_node_id: ''
       X: -93.3001059285022
       Y: 44.86051994827511

@@ -16,7 +16,7 @@ changes:
 - roadway_addition:
     links:
     - A: 90009
-      B: 950218
+      B: 840020
       model_link_id: 1750000
       distance: 0.11769
       roadway: tertiary
@@ -39,7 +39,7 @@ changes:
       trn_priority: 0.0
       ttime_assert: 0.0
       lanes: 1
-    - A: 950218
+    - A: 840020
       B: 410764
       model_link_id: 1750000
       distance: 0.08782
@@ -64,7 +64,7 @@ changes:
       ttime_assert: 0.0
       lanes: 1
     - A: 410764
-      B: 950218
+      B: 840020
       model_link_id: 1750000
       distance: 0.08782
       roadway: tertiary
@@ -87,7 +87,7 @@ changes:
       trn_priority: 0.0
       ttime_assert: 0.0
       lanes: 1
-    - A: 950218
+    - A: 840020
       B: 90009
       model_link_id: 1750000
       distance: 0.11769
@@ -207,7 +207,7 @@ changes:
       trn_priority: 0.0
       ttime_assert: 0.0
       lanes: 1
-    - A: 950218
+    - A: 840020
       B: 950219
       model_link_id: 1750000
       distance: 0.1508
@@ -232,7 +232,7 @@ changes:
       ttime_assert: 0.0
       lanes: 1
     - A: 950219
-      B: 950218
+      B: 840020
       model_link_id: 1750000
       distance: 0.1508
       roadway: tertiary
@@ -261,7 +261,7 @@ changes:
       walk_access: 0.0
       bike_access: 0.0
       rail_only: 0
-      model_node_id: 950218
+      model_node_id: 840020
       osm_node_id: ''
       X: -93.10983150259267
       Y: 44.85930302096519
